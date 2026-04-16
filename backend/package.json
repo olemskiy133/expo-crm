@@ -1,0 +1,11 @@
+{
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express":"^4",
+    "cors":"^2",
+    "mongoose":"^7",
+    "multer":"^1",
+    "tesseract.js":"^4",
+    "dotenv":"^16"
+  }
+}

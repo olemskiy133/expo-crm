@@ -1,0 +1,4 @@
+body{font-family:-apple-system;background:#f2f2f7}
+.screen{padding:20px}
+.tabbar{position:fixed;bottom:0;width:100%;display:flex;justify-content:space-around;background:#fff}
+button{border-radius:12px;padding:10px}
